@@ -8,6 +8,7 @@ Steps:
 2. Access Webdriver
 3. Access website
 4. Locate element's XPath
-What I did: 
+### What I did: 
+Installed selenium, python, ChromeDriver; connected ChromeDriver to python file
 
 
