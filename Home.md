@@ -2,6 +2,7 @@
 
 ## Day 1 - Introduction to Data Scraping
 [Article](https://towardsdatascience.com/how-to-use-selenium-to-web-scrape-with-example-80f9b23a843a)
+[Article 2](https://medium.com/@prakrutipathak/web-scraping-a-step-by-step-guide-using-selenium-and-muicircular-41d50d469fc1)
 ### What I learned:
 Steps: 
 1. Install and import Selenium
