@@ -16,7 +16,7 @@ Installed selenium, python, ChromeDriver; connected ChromeDriver to python file
 ### What I learned:
 How to use the selenium 'options' and 'service' key words, also how to integrate pandas data frames with selenium/python
 ### What I did:
-Finished introducing myself to data scraping by scraping salary data from basketball players, will learn how to make this more dynamic in the future
+Finished introducing myself to data scraping by scraping salary data from basketball players, will learn how to make this more dynamic in the future, also did a lot of debugging with the chromedriver
 
 
 
