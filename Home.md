@@ -1,6 +1,6 @@
 [Doc with progress](https://docs.google.com/document/d/1kL9KkhEgLk-amE8BRmSgvzKboTlwjXhgLHPlkJwlrJ8/edit?usp=sharing)
 
-## Day 1 - Introduction to Data Scraping
+## Day 1 - Introduction to Data Scraping (May 13)
 [Article](https://towardsdatascience.com/how-to-use-selenium-to-web-scrape-with-example-80f9b23a843a)
 [Article 2](https://medium.com/@prakrutipathak/web-scraping-a-step-by-step-guide-using-selenium-and-muicircular-41d50d469fc1)
 ### What I learned:
@@ -12,18 +12,25 @@ Steps:
 ### What I did: 
 Installed selenium, python, ChromeDriver; connected ChromeDriver to python file
 
-## Day 2 - Finished Introductory Data Scraping
+## Day 2 - Finished Introductory Data Scraping (May 14)
 ### What I learned:
 How to use the selenium 'options' and 'service' key words, also how to integrate pandas data frames with selenium/python
 ### What I did:
 Finished introducing myself to data scraping by scraping salary data from basketball players, will learn how to make this more dynamic in the future, also did a lot of debugging with the chromedriver
 
-## Day 3 - Started Scraping Dynamic Content
+## Day 3 - Started Scraping Dynamic Content (May 15)
 [Paper](https://www.diva-portal.org/smash/get/diva2:1480471/FULLTEXT01.pdf) [Article](https://crawlbase.com/blog/how-to-scrape-instagram-data-using-python/)
 ### What I learned:
 Read the paper above and learned how to deal with dynamic, user-generated data when scraping. I read the article to learn more about how to actually code this
 ### What I did:
 Populated my pandas dataframe since it was empty before (debugging)
+
+## Day 4 - Started Social Media Scraping + Frontend (May 16)
+[Article](https://medium.com/@sonusantu64/building-a-facebook-comment-bot-with-python-and-selenium-ed88e36a8cf8)
+### What I learned:
+Selenium can automate site actions like clicks and logging into applications
+### What I did:
+Started my FaceBook scraper, will debug later. Also started the frontend for my application and got the HTML template down, will continue with CSS and JavaScript tomorrow (maybe Bootstrap + Flask if I have time)
 
 
 
