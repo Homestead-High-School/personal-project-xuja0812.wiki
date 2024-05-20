@@ -32,5 +32,14 @@ Selenium can automate site actions like clicks and logging into applications
 ### What I did:
 Started my FaceBook scraper, will debug later. Also started the frontend for my application and got the HTML template down, will continue with CSS and JavaScript tomorrow (maybe Bootstrap + Flask if I have time)
 
+## Day 5 - Finished Frontend + Connecting it to Scraper (May 17)
+### What I learned:
+Require.js is a file that can allow the javascript method require() in browsers
+### What I did:
+Implemented Require.js, it's throwing an error right now so I need to debug it next week
 
-
+## Day 6 - Working Through Sentiment Analysis Model (May 20)
+### What I learned: 
+TF-IDF, word embedding, one-hot embedding
+### What I did: 
+Followed the article above to process the document, cleaned and split the csv file into training and testing
