@@ -40,6 +40,7 @@ Implemented Require.js, it's throwing an error right now so I need to debug it n
 
 ## Day 6 - Working Through Sentiment Analysis Model (May 20)
 [Article](https://medium.com/@lei.xiaofan/quick-start-building-sentiment-analysis-models-8c1e78c30b2c)
+[TF-IDF](https://www.geeksforgeeks.org/understanding-tf-idf-term-frequency-inverse-document-frequency/)
 ### What I learned: 
 TF-IDF, word embedding, one-hot embedding
 ### What I did: 
