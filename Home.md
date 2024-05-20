@@ -39,6 +39,7 @@ Require.js is a file that can allow the javascript method require() in browsers
 Implemented Require.js, it's throwing an error right now so I need to debug it next week
 
 ## Day 6 - Working Through Sentiment Analysis Model (May 20)
+[Article](https://medium.com/@lei.xiaofan/quick-start-building-sentiment-analysis-models-8c1e78c30b2c)
 ### What I learned: 
 TF-IDF, word embedding, one-hot embedding
 ### What I did: 
