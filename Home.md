@@ -46,7 +46,7 @@ TF-IDF, word embedding, one-hot embedding
 ### What I did: 
 Followed the article above to process the document, cleaned and split the csv file into training and testing
 
-## Day 7 - 
+## Day 7 - Working on Sentiment Model
 ### What I learned:
 Linear (naive bayes, support vector machine, logistic regression) vs nonlinear classifiers (catboost) vs neural network classifiers; BERT (Bidirectional Representation for Transformers)
 ### What I did:
