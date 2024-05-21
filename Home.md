@@ -45,3 +45,9 @@ Implemented Require.js, it's throwing an error right now so I need to debug it n
 TF-IDF, word embedding, one-hot embedding
 ### What I did: 
 Followed the article above to process the document, cleaned and split the csv file into training and testing
+
+## Day 7 - 
+### What I learned:
+Linear (naive bayes, support vector machine, logistic regression) vs nonlinear classifiers (catboost) vs neural network classifiers; BERT (Bidirectional Representation for Transformers)
+### What I did:
+Almost done with sentiment analysis, don't really know what I'm doing though so I'll learn more today and come back tomorrow and finish the model, next need to connect the frontend and backend (fix requirejs)
