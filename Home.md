@@ -47,6 +47,7 @@ TF-IDF, word embedding, one-hot embedding
 Followed the article above to process the document, cleaned and split the csv file into training and testing
 
 ## Day 7 - Working on Sentiment Model
+[Naive Bayes](https://www.datacamp.com/tutorial/naive-bayes-scikit-learn)
 ### What I learned:
 Linear (naive bayes, support vector machine, logistic regression) vs nonlinear classifiers (catboost) vs neural network classifiers; BERT (Bidirectional Representation for Transformers)
 ### What I did:
