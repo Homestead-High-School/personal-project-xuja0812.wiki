@@ -52,3 +52,10 @@ Followed the article above to process the document, cleaned and split the csv fi
 Linear (naive bayes, support vector machine, logistic regression) vs nonlinear classifiers (catboost) vs neural network classifiers; BERT (Bidirectional Representation for Transformers)
 ### What I did:
 Almost done with sentiment analysis, don't really know what I'm doing though so I'll learn more today and come back tomorrow and finish the model, next need to connect the frontend and backend (fix requirejs)
+
+## Day 8 - Almost Finishing the Scraper
+[Article](https://medium.com/nerd-for-tech/collecting-public-data-from-facebook-using-selenium-and-beautiful-soup-f0f918971000)
+### What I learned:
+You can either use a trained BERT model or train one yourself and it's a lot easier to use a pretrained one
+### What I did:
+Finished up the FaceBook scraper by following the tutorial in the article, will debug it through the week, also still need to figure out how to create a text file from javascript + also python
