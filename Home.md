@@ -46,14 +46,14 @@ TF-IDF, word embedding, one-hot embedding
 ### What I did: 
 Followed the article above to process the document, cleaned and split the csv file into training and testing
 
-## Day 7 - Working on Sentiment Model
+## Day 7 - Working on Sentiment Model (May 21)
 [Naive Bayes](https://www.datacamp.com/tutorial/naive-bayes-scikit-learn)
 ### What I learned:
 Linear (naive bayes, support vector machine, logistic regression) vs nonlinear classifiers (catboost) vs neural network classifiers; BERT (Bidirectional Representation for Transformers)
 ### What I did:
 Almost done with sentiment analysis, don't really know what I'm doing though so I'll learn more today and come back tomorrow and finish the model, next need to connect the frontend and backend (fix requirejs)
 
-## Day 8 - Almost Finishing the Scraper
+## Day 8 - Almost Finishing the Scraper (May 22)
 [Article](https://medium.com/nerd-for-tech/collecting-public-data-from-facebook-using-selenium-and-beautiful-soup-f0f918971000)
 ### What I learned:
 You can either use a trained BERT model or train one yourself and it's a lot easier to use a pretrained one
