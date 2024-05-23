@@ -59,3 +59,9 @@ Almost done with sentiment analysis, don't really know what I'm doing though so 
 You can either use a trained BERT model or train one yourself and it's a lot easier to use a pretrained one
 ### What I did:
 Finished up the FaceBook scraper by following the tutorial in the article, will debug it through the week, also still need to figure out how to create a text file from javascript + also python
+
+## Day 9 - Debugging (May 23) (TEST)
+### What I learned:
+How to troubleshoot the BERT model and Selenium
+### What I did:
+Spent a lot of time debugging my model and scraper
