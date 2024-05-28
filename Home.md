@@ -70,7 +70,7 @@ Spent a lot of time debugging my model and scraper
 
 ## Day 11 - Memorial Day
 
-## Day 12 - Formatting
+## Day 12 - Formatting (May 28)
 ### What I learned:
 Flask can be used to connect a python backend to the frontend
 ### What I did:
