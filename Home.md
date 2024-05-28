@@ -65,3 +65,13 @@ Finished up the FaceBook scraper by following the tutorial in the article, will 
 How to troubleshoot the BERT model and Selenium
 ### What I did:
 Spent a lot of time debugging my model and scraper
+
+## Day 10 - Senior Skip Day
+
+## Day 11 - Memorial Day
+
+## Day 12 - Formatting
+### What I learned:
+Flask can be used to connect a python backend to the frontend
+### What I did:
+Finally got my model and scraper to work over the weekend, created streamlit GUI with the program working on it, still need to work on output fomatting and input formatting, really want flask to work so I can send data to a SQL server
