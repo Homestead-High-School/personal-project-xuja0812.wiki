@@ -75,3 +75,11 @@ Spent a lot of time debugging my model and scraper
 Flask can be used to connect a python backend to the frontend
 ### What I did:
 Finally got my model and scraper to work over the weekend, created streamlit GUI with the program working on it, still need to work on output fomatting and input formatting, really want flask to work so I can send data to a SQL server
+
+## Day 13 - Formatting pt. 2 (May 29)
+### What I did:
+Formatted the reviews and found the average sentiment
+
+## Day 14 - Debugging Flask (May 30)
+### What I learned:
+### What I did:
