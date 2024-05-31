@@ -1,4 +1,5 @@
-[Doc with progress](https://docs.google.com/document/d/1kL9KkhEgLk-amE8BRmSgvzKboTlwjXhgLHPlkJwlrJ8/edit?usp=sharing)
+Tutorials used:
+[Facebook scraper](https://medium.com/nerd-for-tech/collecting-public-data-from-facebook-using-selenium-and-beautiful-soup-f0f918971000)
 
 ## Day 1 - Introduction to Data Scraping (May 13)
 [Article](https://towardsdatascience.com/how-to-use-selenium-to-web-scrape-with-example-80f9b23a843a)
