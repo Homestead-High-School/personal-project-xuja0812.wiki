@@ -81,5 +81,9 @@ Finally got my model and scraper to work over the weekend, created streamlit GUI
 Formatted the reviews and found the average sentiment
 
 ## Day 14 - Debugging Flask (May 30)
-### What I learned:
-### What I did:
+### What I did: 
+Attampted to debug by flask app lol
+
+## Day 15 - Presentation (May 31)
+### What I did: 
+Finished my presentation
